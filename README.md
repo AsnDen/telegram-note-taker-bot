@@ -49,6 +49,14 @@ It is not intended for production use.
 - `/delete <id>` — delete a note
 - `/check <id>` - (un)checks tasks
 
+## Note types
+
+There are 3 note types:
+
+1. Note. General note type
+2. Idea. Marked with `#idea` tag
+3. Task. Has status: `todo` or `done`
+
 ## Data storage
 
 All notes are stored locally in the `STORAGE_PATH` directory.
